@@ -8,4 +8,4 @@ Lets you search your Jellyfin server.
 
 **`[p]setjellyfinapi your_api_key`** - Set API key
 
-**`[p]search [movie or series title]`** - Search the libraries
+**`[p]searchj [movie or series title]`** - Search the libraries
